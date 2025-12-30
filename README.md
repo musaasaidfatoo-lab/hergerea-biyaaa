@@ -1,0 +1,2 @@
+# hergerea-biyaaa
+abdii boruuu
